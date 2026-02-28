@@ -1,0 +1,30 @@
+{
+  "name": "ticket-service",
+  "version": "1.0.0",
+  "description": "Ticket provisioning service",
+  "main": "dist/app/server.js",
+  "scripts": {
+    "dev": "nodemon --exec ts-node src/app/server.ts",
+    "seed": "ts-node src/scripts/seed.ts",
+    "schema:legacy": "ts-node src/scripts/schema-legacy.ts",
+    "harden:schema": "ts-node src/scripts/harden-schema.ts",
+    "repro:bugs": "ts-node src/scripts/repro-bugs.ts",
+    "verify:fixed": "ts-node src/scripts/verify-fixed.ts",
+    "build": "tsc",
+    "start": "node dist/app/server.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "dotenv": "^17.3.1",
+    "express": "^4.18.2",
+    "pg": "^8.11.3"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.5",
+    "@types/pg": "^8.10.9",
+    "nodemon": "^3.0.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
